@@ -34,3 +34,4 @@
 - カテゴリを変えるときは、`categories.js` と `server/receipt.js` の `SYSTEM_PROMPT` にある分類基準を両方直す。
 - 既存のカテゴリ名を変更・削除すると、その名前で保存済みの明細は読み込み時に除外される（元データは `kakeibo-items-backup` に退避）。移行処理を合わせて用意する。
 - 読み取り結果は実際のAPIを呼ばないと確かめられない。画面だけを確認するなら、`ANTHROPIC_BASE_URL` を模擬サーバーに向ける。
+- サーバーの起動コマンドにある `--use-system-ca` は外さない。Nortonなどのセキュリティソフトが通信を検査する環境では、これがないとClaude APIへの接続が証明書エラー（`UNABLE_TO_VERIFY_LEAF_SIGNATURE`）になる。

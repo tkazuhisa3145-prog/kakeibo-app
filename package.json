@@ -5,10 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently -k -n server,client \"npm:dev:server\" \"npm:dev:client\"",
-    "dev:server": "node --watch --env-file-if-exists=.env server/index.js",
+    "dev:server": "node --watch --use-system-ca --env-file-if-exists=.env server/index.js",
     "dev:client": "vite",
     "build": "vite build",
-    "start": "node --env-file-if-exists=.env server/index.js",
+    "start": "node --use-system-ca --env-file-if-exists=.env server/index.js",
     "test": "node --test"
   },
   "dependencies": {

@@ -4,7 +4,7 @@
 
 ## 使い方
 
-Node.js 22.9 以上が必要です。
+Node.js 22.15 以上が必要です。
 
 1. `npm install`
 2. `.env.example` を `.env` にコピーし、`ANTHROPIC_API_KEY` に [Claude Console](https://platform.claude.com/) で発行したAPIキーを設定

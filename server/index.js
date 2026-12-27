@@ -2,7 +2,8 @@ import path from 'node:path';
 import express from 'express';
 import { readReceipt, ReceiptError } from './receipt.js';
 
-const PORT = Number(process.env.PORT) || 3001;
+// PORTは開発ツールが画面用に設定することがあるため、API_PORTを使う
+const PORT = Number(process.env.API_PORT) || 3001;
 const MEDIA_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 
 const app = express();
